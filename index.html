@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Công cụ Ôn thi Học kì 1 Lớp 12 &amp; Tự Kiểm Nghiệm Câu Hỏi (Tiếng Anh 12 · Lịch sử 12 · GDKT &amp; Pháp luật 12) theo cấu trúc mới THPT 2025." />
+  <title>Ôn Thi HK1 Lớp 12 &amp; Tự Kiểm Nghiệm Câu Hỏi — Chuẩn THPT 2025</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e40af'/%3E%3Cpath d='M8 10h16v2.5H8zm0 5h11v2.5H8zm0 5h7v2.5H8z' fill='%23ffffff'/%3E%3Ccircle cx='23' cy='20.5' r='4.5' fill='%2310b981'/%3E%3Cpath d='M21 20.5l1.3 1.3 2.7-2.8' stroke='%23ffffff' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <a href="#dashboard" class="brand" id="brandHomeLink" aria-label="Về trang Tổng quan">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            <path d="m9 10 2 2 4-4"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Ôn Thi HK1 Lớp 12</span>
+          <span class="brand-subtitle">Chuẩn THPT 2025 · Tự Kiểm Nghiệm Đề</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <button type="button" class="nav-btn is-active" data-view="dashboard">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="9" rx="1.5"></rect>
+            <rect x="14" y="3" width="7" height="5" rx="1.5"></rect>
+            <rect x="14" y="12" width="7" height="9" rx="1.5"></rect>
+            <rect x="3" y="16" width="7" height="5" rx="1.5"></rect>
+          </svg>
+          <span>Tổng quan</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="practice">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+          </svg>
+          <span>Luyện tập</span>
+        </button>
+
+        <button type="button" class="nav-btn nav-btn-audit" data-view="audit">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+          <span>Tự kiểm nghiệm</span>
+          <span class="nav-badge nav-badge-amber" id="navAuditBadge" title="Số câu phát hiện đính chính đáp án hoặc lỗi đề gốc">0</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="exam">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="13" r="8"></circle>
+            <path d="M12 9v4l2.5 2.5"></path>
+            <path d="M9 2h6"></path>
+          </svg>
+          <span>Thi thử 2025</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="topics">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+          </svg>
+          <span>Chuyên đề</span>
+        </button>
+
+        <button type="button" class="nav-btn" data-view="mistakes">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"></path>
+          </svg>
+          <span>Câu sai &amp; ★</span>
+          <span class="nav-badge nav-badge-rose" id="navMistakeBadge" hidden>0</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="search-trigger" id="openSearchBtn" title="Tìm kiếm toàn cục (⌘K hoặc Ctrl+K)" aria-label="Tìm kiếm câu hỏi">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="search-trigger-label">Tìm câu hỏi, tư liệu...</span>
+          <kbd class="kbd-hint">⌘K</kbd>
+        </button>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng hoặc Tối">
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Dynamic Application Container -->
+  <main id="appMain" class="app-main" role="main">
+    <noscript>
+      <div class="empty-card">Vui lòng bật JavaScript để sử dụng Công cụ Ôn thi HK1 Lớp 12 &amp; Tự Kiểm Nghiệm Câu Hỏi.</div>
+    </noscript>
+  </main>
+
+  <!-- Footer -->
+  <footer class="app-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Công cụ Ôn thi HK1 Lớp 12 &amp; Tự Kiểm Nghiệm Câu Hỏi</strong> · Tiếng Anh 12 · Lịch sử 12 · GDKT &amp; Pháp luật 12
+      </div>
+      <div class="footer-meta">
+        Chấm điểm chuẩn cấu trúc mới Bộ GD&amp;ĐT THPT 2025 (MCQ 0,25đ &amp; Đúng/Sai lũy tiến 0,10 – 0,25 – 0,50 – 1,00đ) · Hoạt động 100% Offline
+      </div>
+    </div>
+  </footer>
+
+  <!-- Global Search Modal (Cmd+K / Ctrl+K) -->
+  <div class="modal-backdrop" id="searchModal" hidden aria-hidden="true">
+    <div class="modal-dialog search-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+      <div class="search-modal-header">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="search"
+          id="globalSearchInput"
+          class="search-modal-input"
+          placeholder="Nhập từ khóa có dấu hoặc không dấu (VD: dien bien phu, respiratory, thu nhap thu dong, doi moi...)"
+          autocomplete="off"
+          aria-label="Tìm kiếm câu hỏi toàn cục"
+        />
+        <button type="button" class="modal-close-btn" id="closeSearchBtn" aria-label="Đóng tìm kiếm">ESC</button>
+      </div>
+      <div class="search-filter-bar" id="searchModalFilters">
+        <span id="searchModalTitle" class="sr-only">Tìm kiếm toàn cục ngân hàng câu hỏi</span>
+        <button type="button" class="chip is-active" data-search-subj="all">Tất cả môn</button>
+        <button type="button" class="chip" data-search-subj="anh12">Tiếng Anh 12</button>
+        <button type="button" class="chip" data-search-subj="su12">Lịch sử 12</button>
+        <button type="button" class="chip" data-search-subj="ktpl12">GDKT &amp; Pháp luật 12</button>
+        <button type="button" class="chip" data-search-subj="audit">Chỉ câu Đính chính / Lỗi đề</button>
+      </div>
+      <div class="search-results-list" id="globalSearchResults"></div>
+    </div>
+  </div>
+
+  <!-- Confirmation / Generic Modal -->
+  <div class="modal-backdrop" id="confirmModal" hidden aria-hidden="true">
+    <div class="modal-dialog confirm-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+      <div class="confirm-modal-header">
+        <h3 id="confirmModalTitle">Xác nhận</h3>
+        <button type="button" class="modal-close-btn" id="closeConfirmModalBtn" aria-label="Đóng hộp thoại">✕</button>
+      </div>
+      <div class="confirm-modal-body" id="confirmModalBody"></div>
+      <div class="confirm-modal-actions" id="confirmModalActions"></div>
+    </div>
+  </div>
+
+  <!-- Hidden JSON Restore File Input -->
+  <input type="file" id="importProgressInput" accept="application/json,.json" hidden />
+
+  <!-- Toast Notification Container -->
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <!-- Data Scripts (Exact Required Load Order: 7 Modules Before app.js) -->
+  <script src="data/anh12.js"></script>
+  <script src="data/su12-dc.js"></script>
+  <script src="data/su12-ht1.js"></script>
+  <script src="data/su12-ht2.js"></script>
+  <script src="data/su12-ht3.js"></script>
+  <script src="data/su12-ht4.js"></script>
+  <script src="data/ktpl12.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
